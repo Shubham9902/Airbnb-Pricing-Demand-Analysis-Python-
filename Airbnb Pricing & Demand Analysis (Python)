@@ -1,0 +1,32 @@
+# 🏡 Airbnb Pricing & Demand Analysis
+
+## 📌 Business Problem
+Airbnb hosts often rely on guesswork for pricing, leading to missed revenue opportunities or lower occupancy due to inaccurate pricing strategies.
+---
+## 🔍 Key Insights
+- Analyzed 50,000+ listings and built a regression model explaining ~70–75% price variance  
+- Listings in prime locations showed significantly higher pricing, indicating strong location-driven revenue impact  
+- Property type and availability were key factors influencing pricing and demand patterns  
+---
+## 💡 Business Impact
+- Enabled data-driven pricing strategies instead of guess-based decisions  
+- Identified opportunities to improve occupancy rates and maximize revenue  
+- Provided insights to support dynamic pricing and competitive positioning  
+---
+## ⚙️ Approach
+- Data Cleaning & Preprocessing  
+- Exploratory Data Analysis (EDA)  
+- Feature Engineering  
+- Regression Modeling  
+---
+## 🛠️ Tools Used
+- Python (Pandas, NumPy, Matplotlib)  
+- Machine Learning (Regression Models)  
+---
+## 📂 Project Structure
+- `notebook/` → Jupyter notebook  
+- `data/` → dataset  
+- `images/` → visualizations  
+---
+## 🚀 Key Takeaway
+Pricing in Airbnb is heavily influenced by location and property characteristics. Data-driven pricing can significantly improve both occupancy and revenue performance.
